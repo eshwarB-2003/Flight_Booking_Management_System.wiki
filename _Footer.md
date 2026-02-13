@@ -1,8 +1,35 @@
-Description of Event-driven Mircroservice architecture Event-Driven Microservices Architecture (EDA + Microservices) is a system design where:
-The application is split into independent microservices
+Create one section per service:
 
-Services communicate asynchronously using events
+User Service
 
-Services do not directly depend on each other
+Authentication (JWT)
 
-Instead of calling each other directly via REST, services publish and subscribe to events.
+User registration
+
+Role management
+
+Flight Search Service
+
+Flight search API
+
+Filtering logic
+
+Database ownership
+
+Booking Service
+
+Create booking
+
+Publish BookingCreated event
+
+Payment Service
+
+Consume booking event
+
+Publish PaymentCompleted event
+
+Notification Service
+
+Consume events
+
+Send email / in-app notification
