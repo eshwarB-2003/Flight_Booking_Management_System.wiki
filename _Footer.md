@@ -1,33 +1,15 @@
-Create one section per service:
+The Flight Booking Management System is designed using an Event-Driven Microservices Architecture.
 
-User Service
+The system is composed of independent microservices that:
 
-Authentication (JWT)
+Own their own database (Database-per-Service pattern)
 
-User registration
+Communicate asynchronously using events
 
-Role management
+Can be deployed and scaled independently
 
-Flight Search Service
+Are loosely coupled
 
-Flight search API
+Instead of direct service-to-service calls, services communicate through an Event Broker (Kafka / RabbitMQ).
 
-Filtering logic
-
-Database ownership
-
-Booking Service
-
-Create booking
-
-Publish BookingCreated event
-
-Consume booking event
-
-Publish PaymentCompleted event
-
-Notification Service
-
-Consume events
-
-Send email / in-app notification
+This ensures high scalability, resilience, and flexibility.
