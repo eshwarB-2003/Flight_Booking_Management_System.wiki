@@ -22,8 +22,6 @@ Create booking
 
 Publish BookingCreated event
 
-Payment Service
-
 Consume booking event
 
 Publish PaymentCompleted event
